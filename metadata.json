@@ -1,0 +1,6 @@
+{
+  "name": "Flow State",
+  "description": "A productivity, habit tracking, focus timer, and AI smart task creation app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
